@@ -26,3 +26,5 @@ An interactive **Streamlit** web application for real-time and batch predictive 
 ├── stage2_rf_model.pkl      # Trained Stage 2 Random Forest model
 ├── requirements.txt         # Python dependencies
 └── README.md                # Project documentation and setup guide 
+
+Streamlit APP Link: https://smartfactorycontrolsystem.streamlit.app/
